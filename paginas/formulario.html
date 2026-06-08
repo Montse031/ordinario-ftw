@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Formulario de Adopción</h1>
+
+    <form action="/">
+
+        <fieldset>
+            <legend>Datos Personales</legend>
+
+            <label for="nomb">Nombre:</label><br>
+            <input type="text" id="nomb" name="nomb" required><br>
+
+            <label for="edad">Edad:</label><br>
+            <input type="number" id="edad" name="edad" min="18" max="100" required><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Datos de Contacto</legend>
+            <label for="correo">Correo:</label><br>
+            <input type="email" id="correo" name="correo" required><br>
+
+            <label for="tel">Teléfono:</label><br>
+            <input type="tel" id="tel" name="tel" pattern="[0-9]{10}" required><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Tipo de vivienda</legend>
+            <input type="radio" id="casa" name="vivienda" value="Casa" required>
+            <label for="casa">Casa</label><br>
+
+            <input type="radio" id="departamento" name="vivienda" value="Departamento">
+            <label for="departamento">Departamento</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Experiencia previa</legend>
+    
+            <input type="radio" id="exp1" name="experiencia" value="antes">
+            <label for="exp1">He tenido mascotas antes</label><br>
+
+            <input type="radio" id="exp2" name="experiencia" value="actualmente">
+            <label for="exp2">Tengo mascotas actualmente en casa</label><br>
+
+            <input type="radio" id="exp3" name="experiencia" value="primera">
+            <label for="exp3">Será mi primera mascota</label>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Mascota</legend>
+            <label for="op4">¿Qué mascota deseas adoptar?</label>
+
+            <select id="tipoMascota" name="tipoMascota">
+                <option value="">Selecciona una opción</option>
+                <option value="Perro">Perro</option>
+                <option value="Gato">Gato</option>
+            </select>
+        </fieldset>
+
+        <button type="submit">Enviar Solicitud</button>
+    </form>
+    <script src="/js/formulario.js"></script>
+</body>
+</html>

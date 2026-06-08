@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+<body>
+    <h1>¿Qué mascota es ideal para ti?</h1>
+    
+    <form id="quiz-form">
+        <fieldset>
+            <legend>¿Dónde vives?</legend>
+            <input type="radio" id="lugar1" name="vivienda" value="patio">
+            <label for="lugar1">Casa con patio</label><br>
+
+            <input type="radio" id="lugar2" name="vivienda" value="casa_pequeña">
+            <label for="lugar2">Casa pequeña</label><br>
+
+            <input type="radio" id="lugar3" name="vivienda" value="depto">
+            <label for="lugar3">Departamento</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Cuánto tiempo libre tienes?</legend>
+            <input type="radio" id="tiempo1" name="tiempo" value="menos2">
+            <label for="tiempo1">Menos de 2 horas</label><br>
+
+            <input type="radio" id="tiempo2" name="tiempo" value="entre2_5">
+            <label for="tiempo2">Entre 2 y 5 horas</label><br>
+
+            <input type="radio" id="tiempo3" name="tiempo" value="mas5">
+            <label for="tiempo3">Más de 5 horas</label><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Qué prefieres?</legend>
+            <input type="radio" id="gusto1" name="preferencia" value="caminar">
+            <label for="gusto1">Salir a caminar</label><br>
+
+            <input type="radio" id="gusto2" name="preferencia" value="casa">
+            <label for="gusto2">Estar tranquilo en casa</label><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Cuánto espacio tienes?</legend>
+            <input type="radio" id="espacio1" name="espacio" value="poco">
+            <label for="espacio1">Poco</label><br>
+
+            <input type="radio" id="espacio2" name="espacio" value="medio">
+            <label for="espacio2">Medio</label><br>
+
+            <input type="radio" id="espacio3" name="espacio" value="mucho">
+            <label for="espacio3">Mucho</label><br>
+        </fieldset>
+
+        <button type="button" onclick="calcularResultado()">Ver resultados</button>
+    </form>
+    <div id="resultado-final" style="margin-top: 20px; font-weight: bold;"></div>
+    <script src="/js/quiz.js"></script>
+</body>
+</html>
