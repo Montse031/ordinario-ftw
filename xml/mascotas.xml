@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mascotas>
+    <mascota>
+        <nombre>Luna</nombre>
+        <tipo>Gato</tipo>
+        <edad>2 años</edad>
+        <sexo>Hembra</sexo>
+        <tamaño>Pequeño</tamaño>
+        <descripcion>Muy juguetona, le encanta dormir al sol y es experta en ronronear.</descripcion>
+    </mascota>
+
+    <mascota>
+        <nombre>Max</nombre>
+        <tipo>Perro</tipo>
+        <edad>5 años</edad>
+        <sexo>Macho</sexo>
+        <tamaño>Grande</tamaño>
+        <descripcion>Un compañero fiel y muy activo, ideal para familias con espacio para correr.</descripcion>
+    </mascota>
+    
+    <mascota>
+        <nombre>Bruno</nombre>
+        <tipo>Perro</tipo>
+        <edad>3 años</edad>
+        <sexo>Macho</sexo>
+        <tamaño>Grande</tamaño>
+        <descripcion>Muy sociable y excelente con niños.</descripcion>
+    </mascota>
+
+    <mascota>
+        <nombre>Maya</nombre>
+        <tipo>Perro</tipo>
+        <edad>1 año</edad>
+        <sexo>Hembra</sexo>
+        <tamaño>Mediano</tamaño>
+        <descripcion>Muy inteligente y llena de energía.</descripcion>
+    </mascota>
+
+    <mascota>
+        <nombre>Misi</nombre>
+        <tipo>Gato</tipo>
+        <edad>2 años</edad>
+        <sexo>Hembra</sexo>
+        <tamaño>Pequeño</tamaño>
+        <descripcion>Muy tranquila y elegante, ama descansar.</descripcion></mascota>
+    
+    <mascota>
+        <nombre>Coco</nombre>
+        <tipo>Gato</tipo>
+        <edad>1 año</edad>
+        <sexo>Macho</sexo>
+        <tamaño>Mediano</tamaño>
+        <descripcion>Vocal, le encanta interactuar con todos.</descripcion>
+    </mascota>
+
+    <mascota>
+        <nombre>Toby</nombre>
+        <tipo>Perro</tipo>
+        <edad>7 años</edad>
+        <sexo>Macho</sexo>
+        <tamaño>Pequeño</tamaño>
+        <descripcion>Cariñoso, le encanta seguir rastros olfativos.</descripcion>
+    </mascota>
+    
+    <mascota>
+        <nombre>Kira</nombre>
+        <tipo>Perro</tipo>
+        <edad>2 años</edad>
+        <sexo>Hembra</sexo>
+        <tamaño>Grande</tamaño>
+        <descripcion>Leal, protectora y muy obediente.</descripcion>
+    </mascota>
+    
+    <mascota>
+        <nombre>Rocky</nombre>
+        <tipo>Perro</tipo>
+        <edad>4 años</edad>
+        <sexo>Macho</sexo>
+        <tamaño>Pequeño</tamaño>
+        <descripcion>Divertido y un poco perezoso, ama comer.</descripcion>
+    </mascota>
+
+    <mascota>
+        <nombre>Cleo</nombre>
+        <tipo>Gato</tipo>
+        <edad>4 años</edad>
+        <sexo>Hembra</sexo>
+        <tamaño>Mediano</tamaño>
+        <descripcion>Gigante gentil, muy juguetona y curiosa.</descripcion>
+    </mascota>
+    
+    <mascota>
+        <nombre>Felix</nombre>
+        <tipo>Gato</tipo>
+        <edad>3 años</edad>
+        <sexo>Macho</sexo>
+        <tamaño>Pequeño</tamaño>
+        <descripcion>Tímido con extraños, pero fiel a su dueño.</descripcion>
+    </mascota>
+    
+    <mascota>
+        <nombre>Nala</nombre>
+        <tipo>Gato</tipo>
+        <edad>5 años</edad>
+        <sexo>Hembra</sexo>
+        <tamaño>Mediano</tamaño>
+        <descripcion>Muy activa, parece un pequeño leopardo.</descripcion>
+    </mascota>
+    
+    <mascota>
+        <nombre>Salem</nombre>
+        <tipo>Gato</tipo>
+        <edad>2 años</edad>
+        <sexo>Macho</sexo>
+        <tamaño>Mediano</tamaño>
+        <descripcion>Cariñoso, busca siempre mimos.</descripcion>
+    </mascota>
+</mascotas>
