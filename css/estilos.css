@@ -1,0 +1,83 @@
+/* Configuración global */
+body {
+    background-color: #fce4ec; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a4a4a;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #f8bbd0; 
+    padding: 15px;
+    border-radius: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #880e4f;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+h1 {
+    color: #ad1457;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
+
+.galeria-imagenes {
+    display: flex;
+    justify-content: center; 
+    gap: 20px;             
+    margin-bottom: 20px;
+}
+
+
+
+.grid-mascotas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.tarjeta {
+    background: #fff5f8; 
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-top: 5px solid #f8bbd0;
+    transition: transform 0.2s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.05); /* Efecto suave al pasar el mouse */
+}
+
+.tarjeta h3 { color: #ad1457; margin-top: 0; }
+.filtros { margin-bottom: 20px; text-align: center; }

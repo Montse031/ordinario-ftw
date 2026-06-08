@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mascotas en adopcion</title>
+    <link rel="stylesheet" href="/css/estilos.css"
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Mascotas disponibles en nuestro albergue</h1>
+        <p>Conoce a las mascotas que actualmente buscan un hogar lleno de amor.
+            Puedes utilizar los filtros para encontrar a tu compañero ideal.</p>
+
+        <div class="filtros">
+            <input type="text" id="buscar" placeholder="Buscar mascota">
+            <select id="filtroTipo">
+                <option value="todos">Todos</option>
+                <option value="Perro">Perros</option>
+                <option value="Gato">Gatos</option>
+            </select>
+        </div>
+    
+        <div id="contenedor-tarjetas" class="grid-mascotas"></div>
+           
+        <br>
+        <a href="gatos.html">Gatitos de nuestro albergue</a>
+    </div>
+    
+    <script src="/js/mascotas.js"></script>
+</body>
+</html>
